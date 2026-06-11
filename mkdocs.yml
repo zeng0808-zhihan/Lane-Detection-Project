@@ -1,0 +1,24 @@
+site_name: 自动驾驶车道线检测系统
+site_description: 基于计算机视觉的车道线检测 - 期末作业
+site_author: 曾志韩
+
+theme:
+  name: material
+  language: zh
+
+nav:
+  - 首页: index.md
+  - 项目介绍: introduction.md
+  - 检测方法: method.md
+  - 实验结果: results.md
+  - 总结与致谢: thanks.md
+
+# 确保图片文件被复制
+extra_css: []
+extra_javascript: []
+
+# 包含静态文件
+use_directory_urls: true
+
+# 额外文件
+repo_url: https://github.com/zeng0808-zhihan/Lane-Detection-Project
